@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hào Web SEO — Tối Ưu Giao Diện Chuẩn SEO, CRO &amp; Tốc Độ Dưới 1 Giây</title>
+  <meta name="description" content="Chuyên tối ưu Website chuẩn Technical SEO, CRO tăng tỷ lệ chốt đơn, tốc độ tải dưới 1 giây và chuyển đổi Code tay ↔ WordPress giữ nguyên 100% dữ liệu &amp; thứ hạng. Mở code thật, kiểm chứng trực tiếp.">
+  <link rel="canonical" href="https://haowebseo.site/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#111827">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:url" content="https://haowebseo.site/">
+  <meta property="og:site_name" content="Hào Web SEO">
+  <meta property="og:title" content="Hào Web SEO — Web Chuẩn Từ Gốc, Bấm Là Lên Dưới 1 Giây">
+  <meta property="og:description" content="Tối ưu Technical SEO, CRO chốt đơn, tốc độ tải < 1s và chuyển đổi nền tảng an toàn. Trải nghiệm trực tiếp bản demo Ecommerce 500 sản phẩm sống.">
+
+  <!-- Fonts: Preconnect + Display Swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Structured Data (Entity & Service Graph) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://haowebseo.site/#website",
+        "url": "https://haowebseo.site/",
+        "name": "Hào Web SEO",
+        "description": "Tối ưu Website chuẩn Technical SEO, CRO và tốc độ tải dưới 1 giây",
+        "inLanguage": "vi-VN",
+        "publisher": { "@id": "https://haowebseo.site/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://haowebseo.site/#person",
+        "name": "Lê Nhị Hào (Hào Web SEO)",
+        "alternateName": "Hào Web SEO",
+        "url": "https://haowebseo.site/",
+        "email": "mailto:haowebseo.work@gmail.com",
+        "jobTitle": "Chuyên gia Technical SEO, CRO & Tối ưu Website",
+        "sameAs": [
+          "https://www.youtube.com/@haowebseo",
+          "https://www.tiktok.com/@haowebseo",
+          "https://www.facebook.com/haowebseo/"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://haowebseo.site/#service",
+        "name": "Hào Web SEO — Dịch vụ Tối ưu Website Chuẩn SEO & CRO",
+        "url": "https://haowebseo.site/",
+        "provider": { "@id": "https://haowebseo.site/#person" },
+        "areaServed": "VN",
+        "serviceType": [
+          "Tối ưu tốc độ website dưới 1 giây",
+          "Tối ưu giao diện chuẩn Technical SEO",
+          "Tối ưu tỷ lệ chuyển đổi CRO",
+          "Chuyển đổi Website Code tay sang WordPress và ngược lại không mất dữ liệu"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #FAFAF9;
+      --surface: #FFFFFF;
+      --surface-alt: #F3F4F6;
+      --ink: #111827;
+      --muted: #4B5563;
+      --border: #E5E7EB;
+      --accent: #0F766E;
+      --accent-hover: #115E59;
+      --accent-soft: #CCFBF1;
+      --danger: #B91C1C;
+      --danger-soft: #FEE2E2;
+      --radius: 14px;
+      --max: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 250, 249, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--ink);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.85rem;
+      position: relative;
+    }
+    .brand-mark::after {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #14B8A6;
+      position: absolute;
+      right: 5px;
+      bottom: 5px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.93rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary { background: var(--ink); color: #fff; }
+    .btn-primary:hover { background: #1F2937; transform: translateY(-1px); }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-accent:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .btn-outline { background: var(--surface); color: var(--ink); border-color: var(--border); }
+    .btn-outline:hover { border-color: var(--ink); }
+
+    /* Hero */
+    .hero { padding: 64px 0 56px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .eyebrow-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2rem, 4vw, 3.05rem);
+      line-height: 1.16;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+    }
+    .hero-sub {
+      margin: 0 0 28px;
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 56ch;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .trust-row span { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
+
+    /* Proof Card */
+    .proof-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 12px 32px -16px rgba(17, 24, 39, 0.12);
+    }
+    .proof-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .proof-title { font-weight: 700; font-size: 0.95rem; }
+    .badge-live {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent-hover);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .metric-row {
+      display: grid;
+      grid-template-columns: 1fr auto auto;
+      align-items: center;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.9rem;
+    }
+    .metric-row:last-of-type { border-bottom: none; }
+    .metric-name { font-weight: 600; color: var(--ink); }
+    .m-before {
+      font-size: 0.82rem;
+      color: var(--danger);
+      background: var(--danger-soft);
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-decoration: line-through;
+    }
+    .m-after {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--accent-hover);
+      background: var(--accent-soft);
+      padding: 4px 9px;
+      border-radius: 6px;
+    }
+    .proof-foot {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section { padding: 56px 0; }
+    .section-alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-head { max-width: 680px; margin-bottom: 34px; }
+    .sec-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      font-weight: 800;
+    }
+    .sec-desc { margin: 0; color: var(--muted); font-size: 0.98rem; }
+
+    /* Demo Showcase */
+    .demo-box {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      align-items: center;
+    }
+    .demo-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 22px; }
+    .pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+    .demo-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .demo-checklist {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .demo-checklist h3 { margin: 0 0 12px; font-size: 0.98rem; }
+    .demo-checklist ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; font-size: 0.9rem; color: var(--muted); }
+    .demo-checklist li strong { color: var(--ink); }
+
+    /* Services Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.1rem; font-weight: 700; }
+    .price-tag {
+      white-space: nowrap;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      color: var(--ink);
+    }
+    .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .card ul { margin: 12px 0 0; padding-left: 18px; font-size: 0.88rem; color: var(--muted); display: grid; gap: 6px; }
+
+    /* Channels */
+    .channels-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .channel-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .channel-card:hover { border-color: var(--ink); transform: translateY(-2px); }
+    .ch-label { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 6px; }
+    .ch-title { font-weight: 700; font-size: 1rem; margin-bottom: 6px; }
+    .ch-desc { font-size: 0.85rem; color: var(--muted); margin: 0; }
+
+    /* Audit CTA */
+    .audit-box {
+      background: var(--ink);
+      color: #F9FAFB;
+      border-radius: 20px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .audit-box h2 { color: #fff; }
+    .audit-box p { color: #D1D5DB; margin: 0; }
+    .audit-form { display: grid; gap: 12px; }
+    .audit-form input, .audit-form select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #374151;
+      background: #1F2937;
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    .audit-form input::placeholder { color: #9CA3AF; }
+    .audit-note { font-size: 0.8rem; color: #9CA3AF; margin-top: 4px; }
+
+    /* Footer */
+    footer {
+      padding: 32px 0 42px;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .foot-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .demo-box, .cards-grid, .audit-box { grid-template-columns: 1fr; }
+      .channels-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nav-links { display: none; }
+      .hero { padding: 40px 0 36px; }
+      .audit-box { padding: 26px 20px; }
+    }
+    @media (max-width: 520px) {
+      .channels-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">HW</span>
+        <span>Hào Web SEO</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#demo-song">Demo Sống</a>
+        <a href="#dich-vu">Dịch Vụ</a>
+        <a href="#kenh-video">Kênh Video</a>
+        <a href="#kham-web">Khám Web</a>
+      </nav>
+      <a class="btn btn-primary" href="#kham-web">Nhận Khám Web</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Technical SEO · CRO · Tốc độ thực &lt; 1 giây
+          </div>
+          <h1>Web chuẩn SEO là chuẩn từ gốc — bấm là lên dưới 1 giây.</h1>
+          <p class="hero-sub">
+            Không nhồi 30 plugin chữa cháy, không nói lý thuyết suông trên slide. Mọi kỹ thuật tối ưu tốc độ, bộ lọc chuẩn SEO, Schema và chốt đơn CRO đều được <strong>mở code thật và kiểm chứng trực tiếp trên giao diện sống</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="https://demo.haowebseo.site" target="_blank" rel="noopener">
+              Bấm Test Demo 500 SP Live &rarr;
+            </a>
+            <a class="btn btn-outline" href="#kham-web">
+              Gửi URL Khám Lỗi Web
+            </a>
+          </div>
+          <div class="trust-row">
+            <span>&#10003; Giữ 100% Database &amp; Thứ hạng khi đổi nền tảng</span>
+            <span>&#10003; Đo cả tương tác thật (INP, CLS, Lọc, Đặt hàng)</span>
+          </div>
+        </div>
+
+        <aside class="proof-card" aria-label="Số liệu tối ưu đã kiểm chứng thực tế">
+          <div class="proof-head">
+            <span class="proof-title">Số liệu đo thực tế (Trước &rarr; Sau tối ưu)</span>
+            <span class="badge-live mono">VERIFIED</span>
+          </div>
+          <div class="metric-row">
+            <span class="metric-name">PageSpeed Mobile (TB 8 loại trang)</span>
+            <span class="m-before mono">61.4</span>
+            <span class="m-after mono">91.3+</span>
+          </div>
+          <div class="metric-row">
+            <span class="metric-name">PageSpeed Desktop</span>
+            <span class="m-before mono">86.3</span>
+            <span class="m-after mono">97.1</span>
+          </div>
+          <div class="metric-row">
+            <span class="metric-name">Total Blocking Time (TBT Mobile)</span>
+            <span class="m-before mono">1,849ms</span>
+            <span class="m-after mono">126ms (-93%)</span>
+          </div>
+          <div class="metric-row">
+            <span class="metric-name">Tốc độ bấm Đặt hàng Checkout</span>
+            <span class="m-before mono">7.61s</span>
+            <span class="m-after mono">&lt; 0.60s</span>
+          </div>
+          <div class="metric-row">
+            <span class="metric-name">Phản hồi trang (LiteSpeed + Redis)</span>
+            <span class="m-before mono">3.40s</span>
+            <span class="m-after mono">0.21s HIT</span>
+          </div>
+          <div class="proof-foot">
+            * Đo bằng hệ thống <strong>Perf Lab</strong> (Lighthouse Navigation + Live Interaction Recorder) trên dự án Ecommerce thực tế.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- LIVE DEMO SHOWCASE -->
+    <section id="demo-song" class="section-alt">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Kiểm chứng tận tay</div>
+          <h2>Website Mẫu Ecommerce 500 Sản Phẩm — Chạy Thật 100%</h2>
+          <p class="sec-desc">Đừng tin lời quảng cáo. Hãy tự bấm trực tiếp vào bản demo bên dưới, thử bộ lọc 7 nhóm thuộc tính, thêm giỏ hàng và dán URL vào Google PageSpeed Insights để tự kiểm chứng.</p>
+        </div>
+
+        <div class="demo-box">
+          <div>
+            <div class="mono" style="font-size:0.84rem; color:var(--accent); font-weight:600; margin-bottom:6px;">
+              LIVE PRODUCTION · HTTPS + HTTP/3 + LITESPEED + REDIS
+            </div>
+            <h3 style="margin:0 0 10px; font-size:1.35rem;">Điện Máy Mẫu — WooCommerce Chuẩn SEO/CRO</h3>
+            <p style="margin:0; color:var(--muted); font-size:0.94rem;">
+              Hệ thống bán hàng đầy đủ 183 danh mục, 500 sản phẩm, tự code <code>flatsome-child</code> từ lõi không phụ thuộc plugin nặng, xử lý lọc tức thì không đẻ URL rác đốt Crawl Budget.
+            </p>
+            <div class="demo-pills">
+              <span class="pill">500 Sản phẩm thật</span>
+              <span class="pill">7 Nhóm bộ lọc tức thì</span>
+              <span class="pill">Schema JSON-LD tự động</span>
+              <span class="pill">LSCache HIT ~0.2s</span>
+            </div>
+            <div class="demo-links">
+              <a class="btn btn-accent" href="https://demo.haowebseo.site/" target="_blank" rel="noopener">Mở Trang Chủ Demo</a>
+              <a class="btn btn-outline" href="https://demo.haowebseo.site/q/quat-tran/" target="_blank" rel="noopener">Test Bộ Lọc Quạt Trần</a>
+              <a class="btn btn-outline" href="https://demo.haowebseo.site/q/quat-dung/" target="_blank" rel="noopener">Test Bộ Lọc Quạt Đứng</a>
+            </div>
+          </div>
+
+          <div class="demo-checklist">
+            <h3>4 điểm bạn nên bấm kiểm tra ngay trên Demo:</h3>
+            <ul>
+              <li><strong>1. Cảm giác "Click là đi":</strong> Chuyển giữa Trang chủ, Danh mục và Chi tiết sản phẩm gần như không thấy độ trễ.</li>
+              <li><strong>2. Bộ lọc chuẩn SEO:</strong> Tick kết hợp nhiều tiêu chí (Thương hiệu, Công suất, Động cơ, Tính năng) — lọc mượt, gắn đúng <code>noindex</code> tránh trùng lặp Google.</li>
+              <li><strong>3. Cấu trúc trang sản phẩm CRO:</strong> Đủ gallery ảnh + video YouTube WebP nhẹ, thông số kỹ thuật chuẩn ACF, nút gọi/Zalo/đặt hàng rõ trên Mobile.</li>
+              <li><strong>4. Đặt hàng không treo:</strong> Tối ưu hóa xử lý đơn &amp; gửi email nền để khách không phải chờ quay vòng 7–10 giây.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="dich-vu">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Dịch vụ thực chiến</div>
+          <h2>Giải quyết dứt điểm 4 bài toán đắt giá nhất của Website bán hàng</h2>
+          <p class="sec-desc">Minh bạch phạm vi, đo số liệu Trước &rarr; Sau rõ ràng, có bản sao lưu rollback an toàn trước mọi thay đổi.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>1. Tối ưu Tốc độ &amp; Technical SEO từ gốc</h3>
+                <span class="price-tag mono">2 – 5 triệu</span>
+              </div>
+              <p>Xử lý triệt để web WordPress / Code tay tải chậm 4–8 giây, đốt tiền quảng cáo và tụt Core Web Vitals.</p>
+              <ul>
+                <li>Tối ưu 3 tầng: Server Cache/Redis, PageSpeed Mobile/Desktop, và tốc độ tương tác (Lọc, Tab, Giỏ hàng).</li>
+                <li>Dọn plugin rác, sửa lỗi <code>robots.txt</code>, Sitemap, Canonical, Schema &amp; cấu trúc Heading.</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="#kham-web">Nhận báo giá theo web hiện tại</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>2. Audit &amp; Tối ưu Chuyển đổi CRO Giao diện</h3>
+                <span class="price-tag mono">3 – 8 triệu</span>
+              </div>
+              <p>Dành cho web đã có traffic/chạy Ads nhưng khách xem xong thoát, tỷ lệ bấm mua hoặc nhắn Zalo thấp.</p>
+              <ul>
+                <li>Phân tích điểm rơi khách hàng trên Trang chủ, Danh mục, Trang sản phẩm &amp; Thanh toán Mobile.</li>
+                <li>Thiết kế lại bố cục nút CTA, bảng thông số, điểm tin cậy và rút gọn bước đặt hàng.</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="#kham-web">Đặt lịch soi lỗi CRO</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>3. Chuyển đổi Code tay &harr; WordPress An toàn</h3>
+                <span class="price-tag mono">5 – 15 triệu</span>
+              </div>
+              <p>Nâng cấp giao diện cũ nát hoặc đổi nền tảng mà không lo mất dữ liệu sản phẩm hay rớt sạch top Google.</p>
+              <ul>
+                <li>Bảo toàn 100% Database sản phẩm, bài viết, hình ảnh và cấu trúc URL cũ (mapping Redirect 301 chuẩn).</li>
+                <li>Kiểm thử toàn diện trên môi trường Staging trước khi chuyển đổi, Downtime = 0.</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="#kham-web">Tư vấn phương án chuyển đổi</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-top">
+                <h3>4. Thiết kế Website &amp; Tool SEO Theo Yêu Cầu</h3>
+                <span class="price-tag mono">5 – 20 triệu</span>
+              </div>
+              <p>Xây mới website bán hàng / doanh nghiệp chuẩn SEO/CRO từ đầu, hoặc đóng gói Extension/Tool tự động hóa tác vụ SEO.</p>
+              <ul>
+                <li>Bàn giao sạch mã nguồn (Code tay hoặc WordPress tối ưu lõi), dễ nhập liệu chuẩn SEO cho nhân viên.</li>
+                <li>Tool tự động hóa nhập liệu, xử lý ảnh chuẩn slug/metadata, đo hiệu năng thực tế.</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="#kham-web">Trao đổi yêu cầu dự án</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHANNELS & TOOLS -->
+    <section id="kenh-video" class="section-alt">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Hệ sinh thái Hào Web SEO</div>
+          <h2>Theo dõi thao tác thực tế hàng tuần &amp; Kho Tool SEO miễn phí</h2>
+          <p class="sec-desc">Toàn bộ kỹ thuật chỉnh giao diện chuẩn SEO, tối ưu CRO và công cụ tự động hóa đều được quay thao tác thật trên các kênh chính thức.</p>
+        </div>
+
+        <div class="channels-grid">
+          <a class="channel-card" href="https://www.youtube.com/@haowebseo" target="_blank" rel="noopener">
+            <div class="ch-label">YouTube 16:9</div>
+            <div class="ch-title">@haowebseo</div>
+            <p class="ch-desc">Series chuyên sâu theo từng tuyến: Giải phẫu giao diện chuẩn SEO, CRO &amp; tốc độ thực chiến.</p>
+          </a>
+          <a class="channel-card" href="https://www.tiktok.com/@haowebseo" target="_blank" rel="noopener">
+            <div class="ch-label">TikTok 9:16</div>
+            <div class="ch-title">@haowebseo</div>
+            <p class="ch-desc">Clip ngắn 60 giây bắt bệnh lỗi SEO/tốc độ thực tế &amp; công thức chụp màn hình áp dụng ngay.</p>
+          </a>
+          <a class="channel-card" href="https://www.facebook.com/haowebseo/" target="_blank" rel="noopener">
+            <div class="ch-label">Facebook Fanpage</div>
+            <div class="ch-title">fb.com/haowebseo</div>
+            <p class="ch-desc">Kênh trao đổi trực tiếp, gửi link nhờ khám web &amp; cập nhật checklist tối ưu mới nhất.</p>
+          </a>
+          <a class="channel-card" href="https://demo.haowebseo.site/" target="_blank" rel="noopener">
+            <div class="ch-label">Kho Demo &amp; Tools</div>
+            <div class="ch-title">demo.haowebseo.site</div>
+            <p class="ch-desc">Trải nghiệm trực tiếp các mẫu giao diện chuẩn SEO/CRO và bộ công cụ hỗ trợ SEO sắp ra mắt.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREE AUDIT CTA -->
+    <section id="kham-web">
+      <div class="container">
+        <div class="audit-box">
+          <div>
+            <div class="sec-kicker" style="color:#5EEAD4;">Khám web thực tế — Không nói chung chung</div>
+            <h2>Gửi URL website của bạn để nhận phân tích 3 lỗi nghẽn lớn nhất</h2>
+            <p>Chỉ cần để lại tên miền và vấn đề bạn đang gặp (web chậm, lọc lỗi SEO, chạy Ads không ra đơn, hoặc cần đổi nền tảng). Tôi sẽ kiểm tra trực tiếp và phản hồi thẳng trọng tâm qua Email hoặc Facebook.</p>
+          </div>
+
+          <form class="audit-form" id="auditForm">
+            <input type="url" id="siteUrl" name="siteUrl" placeholder="Nhập link website (VD: https://tenmiencuaban.com)" required>
+            <select id="issueType" name="issueType" aria-label="Vấn đề cần hỗ trợ">
+              <option value="Tối ưu tốc độ tải web dưới 1 giây">Web chậm — cần tối ưu tốc độ &amp; Core Web Vitals</option>
+              <option value="Audit Technical SEO &amp; Bộ lọc giao diện">Cần kiểm tra lỗi Technical SEO, bộ lọc, Schema</option>
+              <option value="Tối ưu chuyển đổi CRO giao diện">Có traffic/Ads nhưng ít đơn — cần tối ưu CRO</option>
+              <option value="Chuyển đổi Code tay &lt;-&gt; WordPress giữ nguyên SEO">Cần nâng cấp / chuyển nền tảng giữ nguyên Data &amp; Top</option>
+              <option value="Làm website mới chuẩn SEO/CRO">Cần làm website mới chuẩn SEO/CRO từ đầu</option>
+            </select>
+            <button type="submit" class="btn btn-accent" style="width:100%;">Gửi Yêu Cầu Khám Web Qua Email</button>
+            <a class="btn btn-outline" href="https://www.facebook.com/haowebseo/" target="_blank" rel="noopener" style="width:100%; background:transparent; color:#fff; border-color:#4B5563;">
+              Hoặc Nhắn Trực Tiếp Fanpage Hào Web SEO
+            </a>
+            <div class="audit-note">Email công việc: <span class="mono">haowebseo.work@gmail.com</span></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-row">
+      <div><strong>Hào Web SEO</strong> &middot; <span class="mono">haowebseo.site</span> &middot; Tối ưu Website chuẩn SEO, CRO &amp; Tốc độ thực.</div>
+      <div>&copy; 2026 Hào Web SEO. Xây dựng tối giản, tải thực tế &lt; 0.4 giây trên Vercel Edge.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('auditForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var url = document.getElementById('siteUrl').value.trim();
+      var issue = document.getElementById('issueType').value;
+      var subject = encodeURIComponent('[Khám Web] ' + url + ' - ' + issue);
+      var body = encodeURIComponent(
+        'Chào Hào Web SEO,\n\n' +
+        '- Website cần kiểm tra: ' + url + '\n' +
+        '- Vấn đề chính: ' + issue + '\n' +
+        '- Liên hệ lại với mình qua SĐT/Zalo: \n'
+      );
+      window.location.href = 'mailto:haowebseo.work@gmail.com?subject=' + subject + '&body=' + body;
+    });
+  </script>
+</body>
+</html>
